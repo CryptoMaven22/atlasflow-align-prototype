@@ -193,7 +193,33 @@
   @keyframes fade{from{opacity:0;}to{opacity:1;}}
   @keyframes pop{from{transform:scale(.97);opacity:.4;}to{transform:scale(1);opacity:1;}}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;}}
-  @media (max-width:820px){ .rail{display:none;} .ctx{display:none;} main{padding:20px 14px;} .grid2,.legend-grid,.scope-grid{grid-template-columns:1fr;} .grid4{grid-template-columns:repeat(2,1fr);} }
+  @media (max-width:820px){
+  .shell{display:block;}
+  .rail{
+    display:flex;
+    flex-direction:row;
+    width:100%;
+    min-height:auto;
+    overflow-x:auto;
+    border-right:none;
+    border-bottom:1px solid var(--hair);
+    background:#fff;
+    padding:8px;
+    position:sticky;
+    top:56px;
+    z-index:25;
+  }
+  .rail-foot{display:none;}
+  .nav{
+    flex:0 0 auto;
+    width:auto;
+    white-space:nowrap;
+  }
+  .ctx{display:none;}
+  main{padding:18px 14px;}
+  .grid2,.legend-grid,.scope-grid{grid-template-columns:1fr;}
+  .grid4{grid-template-columns:repeat(2,1fr);}
+}
 </style>
 </head>
 <body>
